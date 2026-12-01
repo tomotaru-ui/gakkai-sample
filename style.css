@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&display=swap');
+:root{--ink:#1f1f1f;--sub:#5c5c5c;--rule:#cfcac2;--accent:#7a3f26;--paper:#fff}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"游ゴシック体","Yu Gothic","YuGothic","Hiragino Sans",Meiryo,sans-serif;font-weight:500;line-height:1.85;letter-spacing:.02em}
+a{color:var(--ink);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:var(--accent)}
+.sample{font-size:13px;color:var(--sub);text-align:center;border-bottom:1px solid var(--rule);padding:4px 12px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.site{border-bottom:1px solid var(--ink)}
+header.site .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding-top:22px;padding-bottom:14px}
+.brand{text-decoration:none;display:block}
+.brand .n{font-family:"Shippori Mincho","Yu Mincho","YuMincho",serif;font-size:24px;font-weight:700;line-height:1.4}
+.brand .d{font-size:14px;color:var(--sub)}
+nav.g{border-bottom:1px solid var(--rule)}
+nav.g ul{list-style:none;margin:0 auto;padding:0 24px;max-width:1040px;display:flex;flex-wrap:wrap;gap:0 22px}
+nav.g a{display:block;padding:10px 0;font-size:15.5px;text-decoration:none}
+nav.g a[aria-current]{border-bottom:2px solid var(--ink)}
+main{padding:36px 0 56px}
+h1,h2,h3{font-family:"Shippori Mincho","Yu Mincho","YuMincho",serif;font-weight:700;line-height:1.5}
+h1.page{font-size:30px;margin:0 0 6px}
+.en{color:var(--sub);font-size:14px;letter-spacing:.06em;margin:0 0 28px}
+h2{font-size:22px;margin:40px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+h3{font-size:18px;margin:26px 0 8px}
+p{margin:0 0 1em}
+dl.kv{display:grid;grid-template-columns:9em 1fr;margin:0;border-top:1px solid var(--rule)}
+dl.kv dt,dl.kv dd{margin:0;padding:10px 4px;border-bottom:1px solid var(--rule)}
+dl.kv dt{color:var(--sub)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+thead th,tr.h th{border-bottom:1px solid var(--ink);font-weight:700}
+.scroll{overflow-x:auto}
+.hero{padding:40px 0 34px;border-bottom:1px solid var(--rule)}
+.hero .theme{font-family:"Shippori Mincho","Yu Mincho",serif;font-size:34px;font-weight:700;line-height:1.5;margin:0 0 14px}
+.hero .meta{font-size:18px}
+.cols{display:grid;grid-template-columns:1.2fr 1fr;gap:48px}
+ul.news{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+ul.news li{border-bottom:1px solid var(--rule);padding:10px 2px;display:grid;grid-template-columns:7em 1fr;gap:8px}
+ul.news time{color:var(--sub)}
+.note{color:var(--sub);font-size:15px}
+.sign{text-align:right;margin-top:24px}
+.tt td.s{white-space:nowrap}
+.tt .room{font-weight:700}
+.btn{display:inline-block;border:1px solid var(--ink);padding:8px 22px;text-decoration:none;color:var(--sub)}
+footer.site{border-top:1px solid var(--ink);padding:18px 0 28px;font-size:14px;color:var(--sub)}
+@media (max-width:720px){
+ html{font-size:16px}.cols{grid-template-columns:1fr;gap:16px}.hero .theme{font-size:26px}
+ dl.kv{grid-template-columns:6.5em 1fr}.brand .n{font-size:20px}h1.page{font-size:25px}
+}
